@@ -1,0 +1,16 @@
+{
+  "name": "apps",
+  "version": "1.0.0",
+  "description": "A web-based system for tracking attendance",
+  "keywords": [
+    "\"attendance\"",
+    "\"management\""
+  ],
+  "license": "ISC",
+  "author": "\"Abhiraj\"",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "node.js"
+  }
+}

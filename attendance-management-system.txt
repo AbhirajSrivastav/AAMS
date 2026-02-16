@@ -1,0 +1,26 @@
+attendance-management-system
+│
+├── app/                        # Main application logic
+│   ├── static/                 # CSS, JS, and Image files
+│   │   ├── css/
+│   │   │   └── style.css       # Your signup page styles
+│   │   ├── js/
+│   │   │   └── main.js         # Form validation & interactions
+│   │   └── img/
+│   │       └── logo.png        # Zoho/Project logos
+│   │
+│   ├── templates/              # HTML files
+│   │   └── signup.html         # The page you're building
+│   │
+│   └── routes.py               # Backend logic (if using Flask)
+│
+├── data/                       # Database files or CSVs
+│   └── database.db
+│
+├── docs/                       # Project Synopsis and Reports
+│   ├── synopsis.pdf
+│   └── contributors.txt
+│
+├── .gitignore                  # Files to ignore (like venv/)
+├── README.md                   # Project overview and setup instructions
+└── requirements.txt            # List of Python dependencies

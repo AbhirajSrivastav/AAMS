@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AAMS | Official Website</title>
+    <title>Attendance Management System - Signup</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <div class="hero-wrapper">
+        <div class="container">
+            <div class="info-section">
+                <img src="{{ url_for('static', filename='img/logo.png') }}" alt="Logo" class="logo">
+                <h1>Automated Attendance Management System (AAMS)</h1>
+                <ul class="features-list">
+                    <li>Automate end-to-end attendance tracking</li>
+                    <li>Track students attendance in real-time</li>
+                    <li>Ensure compliance with labor laws</li>
+                    <li>Gain a clear picture of attendance patterns</li>
+                </ul>
+            </div>
+
+            <div class="form-section">
+                <div class="form-card">
+                    <h3>30-day free trial.</h3>
+                    <p>No credit card required. Cancel anytime.</p>
+                    <form action="/register" method="POST">
+                        <input type="text" name="name" placeholder="Name *" required>
+                        <input type="email" name="email" placeholder="Email *" required>
+                        <input type="password" name="password" placeholder="Password *" required>
+                        <div class="phone-row">
+                            <span class="prefix">+91</span>
+                            <input type="tel" name="phone" placeholder="Phone Number *" required>
+                        </div>
+                        <div class="terms">
+                            <input type="checkbox" id="terms" required>
+                            <label for="terms">I agree to the <a href="#">Terms</a> and <a href="#">Privacy Policy</a>.</label>
+                        </div>
+                        <button type="submit" class="signup-btn">FREE SIGN UP</button>
+                    </form>
+                    <div class="toggle-auth">
+        <p>Already have an account? <a href="javascript:void(0)" onclick="toggleAuth()">Sign In</a></p>
+    </div>
+</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="trusted-section">
+        <div class="badge">Trusted by Many University.</div>
+        <div class="logos">
+            <img src="{{ url_for('static', filename='img/uc.png') }}" alt="Uc">
+            <img src="{{ url_for('static', filename='img/u.png') }}" alt="U">
+            <img src="{{ url_for('static', filename='img/up.png') }}" alt="UP">
+        </div>
+    </section>
+
+    <section class="details-section">
+        <div class="details-content">
+            <h2>Everything you need for smart campus tracking</h2>
+            <p>Centralize attendance tracking to allow students and teachers to focus on learning rather than manual paperwork.</p>
+            <div class="accordion">Supports facial recognition <span>⌄</span></div>
+            <div class="accordion">Integrates with biometric devices <span>⌄</span></div>
+            <div class="accordion">Provides useful attendance reports <span>⌄</span></div>
+        </div>
+        <div class="details-img">
+            <img src="{{ url_for('static', filename='img/Dashboard.png') }}" alt="Dashboard">
+        </div>
+    </section>
+
+   <section class="services">
+        <h2>More than just an attendance system</h2>
+        <div class="grid">
+            <div class="card blue">Student Records</div>
+            <div class="card pink">Faculty Portal</div>
+            <div class="card yellow">Attendance Logs</div>
+            <div class="card red">Learning Management</div>
+            <div class="card green">Performance Analytics</div>
+        </div>
+    </section>
+
+    <section class="social-proof">
+        <h2>95% of users saved 10+ minutes per session</h2>
+        <div class="award-container">
+            <div class="award-box">
+                <span class="award-title">STREAK-FREE TRACKING</span>
+                <p>Real-time presence monitoring</p>
+            </div>
+            <div class="award-box">
+                <span class="award-title">REPORT GEN</span>
+                <p>Instant monthly attendance sheets</p>
+            </div>
+            <div class="award-box">
+                <span class="award-title">USER FRIENDLY</span>
+                <p>Integrated student-teacher portal</p>
+            </div>
+        </div>
+        <h2 class="bottom-tag">The smart solution for modern educational institutions</h2>
+    </section>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
