@@ -7,7 +7,7 @@ attendance-management-system
 │   │   ├── js/
 │   │   │   └── main.js         # Form validation & interactions
 │   │   └── img/
-│   │       └── logo.png        # Zoho/Project logos
+│   │       └── logo.png        # Project logos
 │   │
 │   ├── templates/              # HTML files
 │   │   └── signup.html         # The page you're building

@@ -1,7 +1,6 @@
 # AAMS API Documentation
 
 ## Database Integration
-
 The system now uses **SQLite3** for persistent data storage. All data is stored in `attendance.db` with the following tables:
 
 ### Database Tables
